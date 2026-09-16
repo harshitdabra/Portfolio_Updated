@@ -2,7 +2,7 @@ import { T } from "../styles/tokens";
 
 const STATS = [
   { label: "Base",       value: "Dubai, UAE" },
-  { label: "Experience", value: "3+ Yrs"     },
+  { label: "Experience", value: "5+ Yrs"     },
   { label: "Reports",    value: "40+"         },
 ];
 

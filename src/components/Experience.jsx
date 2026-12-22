@@ -7,6 +7,7 @@ function ExpItem({ item, isLast, index }) {
   return (
     <Reveal delay={index * 0.05}>
       <div
+        className="exp-row"
         style={{
           display:             "grid",
           gridTemplateColumns: "200px 1fr",
@@ -101,7 +102,7 @@ function ExpItem({ item, isLast, index }) {
                   position:    "relative",
                 }}
               >
-                <span style={{ position: "absolute", left: 0, color: T.muted, fontSize: "0.72rem" }}>—</span>
+                <span style={{ position: "absolute", left: 0, color: T.muted, fontSize: "0.72rem" }}>/</span>
                 {bullet}
               </li>
             ))}
@@ -116,6 +117,7 @@ export default function Experience() {
   return (
     <section
       id="work"
+      className="section"
       style={{ maxWidth: T.maxW, margin: "0 auto", padding: T.sectionPad }}
     >
       <SectionHeader num="01" title="Experience" count={`(${experience.length} roles)`} />

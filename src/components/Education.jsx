@@ -3,13 +3,12 @@ import SectionHeader from "./SectionHeader";
 import { T } from "../styles/tokens";
 import { education } from "../data/education";
 
-function EduCard({ item, isLast }) {
+function EduCard({ item }) {
   return (
     <Reveal>
       <div
         style={{
-          padding:     "2.5rem 2.8rem",
-          borderRight: isLast ? "none" : `1px solid ${T.border}`,
+          padding: "2.5rem 2.8rem",
         }}
       >
         <div
@@ -47,18 +46,19 @@ function EduCard({ item, isLast }) {
 
 export default function Education() {
   return (
-    <section style={{ maxWidth: T.maxW, margin: "0 auto", padding: "0 3.5rem 8rem" }}>
-      <SectionHeader num="04" title="Education" />
+    <section className="section" style={{ maxWidth: T.maxW, margin: "0 auto", padding: T.sectionPad }}>
+      <SectionHeader num="05" title="Education" />
 
       <div
+        className="grid-3 cells"
         style={{
           display:             "grid",
-          gridTemplateColumns: "repeat(2, 1fr)",
+          gridTemplateColumns: "repeat(3, 1fr)",
           border:              `1px solid ${T.border}`,
         }}
       >
         {education.map((item, i) => (
-          <EduCard key={i} item={item} isLast={i === education.length - 1} />
+          <EduCard key={i} item={item} />
         ))}
       </div>
     </section>

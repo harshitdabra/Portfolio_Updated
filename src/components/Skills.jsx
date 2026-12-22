@@ -31,14 +31,13 @@ function SkillTag({ label }) {
 }
 
 /* ── Single skill column ── */
-function SkillCol({ col, isLast, index }) {
+function SkillCol({ col, index }) {
   return (
     <Reveal delay={index * 0.06}>
       <div
         style={{
-          padding:     "2.8rem",
-          borderRight: isLast ? "none" : `1px solid ${T.border}`,
-          height:      "100%",
+          padding: "2.8rem",
+          height:  "100%",
         }}
       >
         <div
@@ -68,14 +67,16 @@ export default function Skills() {
   return (
     <section
       id="skills"
+      className="section"
       style={{ maxWidth: T.maxW, margin: "0 auto", padding: T.sectionPad }}
     >
-      <SectionHeader num="03" title="Skills" />
+      <SectionHeader num="04" title="Skills" />
 
       <div
+        className="grid-2 cells"
         style={{
           display:             "grid",
-          gridTemplateColumns: "repeat(3, 1fr)",
+          gridTemplateColumns: "repeat(2, 1fr)",
           border:              `1px solid ${T.border}`,
         }}
       >
@@ -84,7 +85,6 @@ export default function Skills() {
             key={col.label}
             col={col}
             index={i}
-            isLast={i === skills.length - 1}
           />
         ))}
       </div>

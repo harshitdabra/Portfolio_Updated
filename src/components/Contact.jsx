@@ -6,7 +6,8 @@ const LINKS = [
   { label: "Email",    value: "dabraharshit@gmail.com",       href: "mailto:dabraharshit@gmail.com"          },
   { label: "LinkedIn", value: "linkedin.com/in/harshitdabra", href: "https://www.linkedin.com/in/harshitdabra/" },
   { label: "GitHub",   value: "github.com/harshitdabra",      href: "https://github.com/harshitdabra"         },
-  { label: "Phone",    value: "+971 058 595 0197",             href: "tel:+9710585950197"                      },
+  { label: "Dune",     value: "dune.com/harshit_dabra",       href: "https://dune.com/harshit_dabra"          },
+  { label: "Phone",    value: "+971 58 595 0197",              href: "tel:+971585950197"                      },
 ];
 
 function ContactLink({ label, value, href }) {
@@ -75,6 +76,7 @@ export default function Contact() {
       style={{ borderTop: `1px solid ${T.border}` }}
     >
       <div
+        className="section grid-2"
         style={{
           maxWidth:            T.maxW,
           margin:              "0 auto",
@@ -117,9 +119,9 @@ export default function Contact() {
               lineHeight: 1.8,
             }}
           >
-            Open to blockchain research, on-chain analytics, and data analyst roles.
+            Open to market research, on-chain analytics and research writing.
             <br />
-            Based in Dubai — open to remote worldwide.
+            Based in Dubai, open to remote worldwide.
           </p>
         </Reveal>
 

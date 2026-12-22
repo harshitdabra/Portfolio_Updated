@@ -2,14 +2,16 @@ import { T } from "../styles/tokens";
 
 const STATS = [
   { label: "Base",       value: "Dubai, UAE" },
-  { label: "Experience", value: "5+ Yrs"     },
+  { label: "Experience", value: "4+ Yrs"     },
   { label: "Reports",    value: "40+"         },
+  { label: "Dune Boards", value: "11"        },
 ];
 
 export default function Hero() {
   return (
     <section
       id="hero"
+      className="hero"
       style={{
         minHeight:      "100vh",
         display:        "flex",
@@ -59,7 +61,7 @@ export default function Hero() {
           }}
         >
           <span style={{ width: 36, height: 1, background: T.muted, display: "inline-block" }} />
-          Blockchain Research &amp; Data Analyst
+          Markets &amp; Blockchain Research Analyst
         </div>
 
         {/* Name */}
@@ -105,13 +107,13 @@ export default function Hero() {
               lineHeight: 1.8,
             }}
           >
-            On-chain analytics, DeFi research, and real-time data infrastructure.
+            Daily research across crypto, commodities and FX, backed by on-chain data.
             <br />
-            Turning raw blockchain data into decisions that matter.
+            I explain what moved a market and show the evidence behind it.
           </p>
 
           {/* Stats */}
-          <div style={{ display: "flex", flexDirection: "row", alignItems: "flex-end", gap: "2.5rem" }}>
+          <div className="stats" style={{ display: "flex", flexDirection: "row", flexWrap: "wrap", alignItems: "flex-end", gap: "2.5rem" }}>
             {STATS.map(({ label, value }) => (
               <div key={label} style={{ display: "flex", flexDirection: "column", gap: "0.3rem" }}>
                 <span style={{ fontFamily: T.mono, fontSize: "0.62rem", letterSpacing: "0.12em", textTransform: "uppercase", color: T.muted2 }}>

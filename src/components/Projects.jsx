@@ -169,37 +169,24 @@ export default function Projects() {
   return (
     <section
       id="projects"
+      className="section"
       style={{ maxWidth: T.maxW, margin: "0 auto", padding: T.sectionPad }}
     >
-      <SectionHeader num="02" title="Projects" count={`(${projects.length})`} />
+      <SectionHeader num="03" title="Projects" count={`(${projects.length})`} />
 
       <div
+        className="grid-2 cells"
         style={{
           display:             "grid",
           gridTemplateColumns: "repeat(2, 1fr)",
           border:              `1px solid ${T.border}`,
         }}
       >
-        {projects.map((p, i) => {
-          const isEven      = i % 2 === 0;
-          const isLast      = i === projects.length - 1;
-          const isSecondLast = i === projects.length - 2;
-
-          return (
-            <div
-              key={i}
-              style={{
-                gridColumn:  p.wide ? "span 2" : "span 1",
-                borderBottom: (isLast || (p.wide && isLast)) ? "none"
-                              : isSecondLast && !p.wide ? "none"
-                              : `1px solid ${T.border}`,
-                borderRight: (!p.wide && isEven) ? `1px solid ${T.border}` : "none",
-              }}
-            >
-              <ProjectCard project={p} index={i} />
-            </div>
-          );
-        })}
+        {projects.map((p, i) => (
+          <div key={p.num} style={{ gridColumn: p.wide ? "1 / -1" : "auto" }}>
+            <ProjectCard project={p} index={i} />
+          </div>
+        ))}
       </div>
     </section>
   );

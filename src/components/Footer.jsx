@@ -11,6 +11,7 @@ export default function Footer() {
 
   return (
     <footer
+      className="footer"
       style={{
         borderTop:      `1px solid ${T.border}`,
         padding:        "1.5rem 3.5rem",

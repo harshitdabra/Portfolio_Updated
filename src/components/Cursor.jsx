@@ -98,8 +98,8 @@ export default function Cursor() {
 
   return (
     <>
-      <div ref={ringRef} style={ringBase} />
-      <div ref={dotRef}  style={dotBase}  />
+      <div className="cursor" ref={ringRef} style={ringBase} />
+      <div className="cursor" ref={dotRef}  style={dotBase}  />
     </>
   );
 }

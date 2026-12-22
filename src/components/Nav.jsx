@@ -2,6 +2,7 @@ import { T } from "../styles/tokens";
 
 const NAV_LINKS = [
   { label: "Work",     href: "#work"     },
+  { label: "Research", href: "#research" },
   { label: "Projects", href: "#projects" },
   { label: "Skills",   href: "#skills"   },
   { label: "Contact",  href: "#contact"  },
@@ -33,6 +34,7 @@ function NavLink({ label, href }) {
 export default function Nav() {
   return (
     <nav
+      className="nav"
       style={{
         position:       "fixed",
         top:            0,
@@ -64,14 +66,14 @@ export default function Nav() {
       </a>
 
       {/* Links */}
-      <ul style={{ display: "flex", gap: "2.5rem", listStyle: "none" }}>
+      <ul className="nav-links" style={{ display: "flex", gap: "2.5rem", listStyle: "none" }}>
         {NAV_LINKS.map((l) => (
           <NavLink key={l.href} {...l} />
         ))}
       </ul>
 
       {/* Status */}
-      <div style={{ display: "flex", alignItems: "center", gap: "0.6rem" }}>
+      <div className="nav-status" style={{ display: "flex", alignItems: "center", gap: "0.6rem" }}>
         <span
           style={{
             width:     6,

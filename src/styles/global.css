@@ -35,3 +35,41 @@ body {
   from { opacity: 0; transform: translateY(28px); }
   to   { opacity: 1; transform: translateY(0); }
 }
+
+section[id] {
+  scroll-margin-top: 3rem;
+}
+
+/* Divider lines between grid cells, correct at any column count */
+.cells {
+  gap: 1px;
+  background: #1a1a1a;
+}
+.cells > * {
+  background: #080808;
+}
+
+/* Touch devices have no pointer to follow */
+@media (hover: none) {
+  body    { cursor: auto; }
+  .cursor { display: none; }
+}
+
+/* Component styles are inline, so overrides here need !important */
+@media (max-width: 860px) {
+  .section  { padding: 5rem 1.4rem !important; }
+  .hero     { padding: 7rem 1.4rem 3.5rem !important; }
+  .nav      { padding: 1.1rem 1.4rem !important; flex-wrap: wrap; gap: 0.8rem; }
+  .nav-links { order: 3; width: 100%; justify-content: space-between; gap: 0.6rem !important; }
+  .footer   { padding: 1.5rem 1.4rem !important; flex-wrap: wrap; gap: 0.6rem; }
+  .grid-2, .grid-3, .exp-row { grid-template-columns: minmax(0, 1fr) !important; }
+  .grid-4   { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .exp-row  { gap: 1.2rem !important; padding: 2.5rem 0 !important; }
+  #contact .grid-2 { gap: 3rem !important; }
+  .stack    { flex-direction: column; gap: 0.5rem !important; }
+  .pad-card { padding: 1.8rem 1.5rem !important; }
+  /* Akira Expanded is very wide, so scale headings to the screen */
+  .hero h1  { font-size: 11vw !important; }
+  #contact .grid-2 > div:first-child > div:first-child { font-size: 8vw !important; }
+  .stats    { flex-wrap: wrap; gap: 1.6rem 2.2rem !important; }
+}

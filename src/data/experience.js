@@ -5,7 +5,7 @@ export const experience = [
     role:    "Financial Markets Analyst",
     company: "Your Mind Media (YMM Research)",
     bullets: [
-      "Write daily market commentary on USD/INR, crude oil, gold, silver and copper, with further coverage of the US dollar, Treasury yields, Indian equities and crypto.",
+      "Write daily market commentary on the Indian rupee, crude oil, gold, silver and copper, with further coverage of the US dollar, Treasury yields, Indian equities and crypto.",
       "Build each note around what moved the market, what pushed the other way and what comes next, after checking live price action and same-day sources.",
       "Supply market analysis to journalists and media, with every claim traced to its exact source.",
       "Answer media Q&A requests on macro, commodities and investing, and monitor tokenization and real-world asset news.",

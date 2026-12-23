@@ -27,7 +27,7 @@ export const reports = [
 ];
 
 export const coverage = [
-  { market: "USD/INR",     focus: "Dollar demand, RBI, foreign flows, oil import bill" },
+  { market: "Indian Rupee", focus: "Dollar demand, RBI, foreign flows, oil import bill" },
   { market: "Crude Oil",   focus: "OPEC+, inventories, shipping routes, Brent and WTI" },
   { market: "Gold",        focus: "Yields, dollar, Fed expectations" },
   { market: "Silver",      focus: "Macro drivers against industrial demand" },

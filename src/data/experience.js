@@ -7,7 +7,7 @@ export const experience = [
     bullets: [
       "Write daily market commentary on USD/INR, crude oil, gold, silver and copper, with further coverage of the US dollar, Treasury yields, Indian equities and crypto.",
       "Build each note around what moved the market, what pushed the other way and what comes next, after checking live price action and same-day sources.",
-      "Footnote every claim with the exact line it rests on, then take the note through editorial review before it goes to journalists.",
+      "Supply market analysis to journalists and media, with every claim traced to its exact source.",
       "Answer media Q&A requests on macro, commodities and investing, and monitor tokenization and real-world asset news.",
     ],
   },

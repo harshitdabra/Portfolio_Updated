@@ -55,12 +55,15 @@ section[id] {
   .cursor { display: none; }
 }
 
+/* An odd last card in a 3-column grid fills its row instead of leaving empty cells */
+.grid-3 > a:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
+
 /* Component styles are inline, so overrides here need !important */
 @media (max-width: 860px) {
   .section  { padding: 5rem 1.4rem !important; }
   .hero     { padding: 7rem 1.4rem 3.5rem !important; }
   .nav      { padding: 1.1rem 1.4rem !important; flex-wrap: wrap; gap: 0.8rem; }
-  .nav-links { order: 3; width: 100%; justify-content: space-between; gap: 0.6rem !important; }
+  .nav-links { order: 3; width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 0.6rem !important; }
   .footer   { padding: 1.5rem 1.4rem !important; flex-wrap: wrap; gap: 0.6rem; }
   .grid-2, .grid-3, .exp-row { grid-template-columns: minmax(0, 1fr) !important; }
   .grid-4   { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }

@@ -110,6 +110,24 @@ export default function Hero() {
             Daily research across crypto, commodities and FX, backed by on-chain data.
             <br />
             I explain what moved a market and show the evidence behind it.
+            <br />
+            <a
+              href="#research"
+              style={{
+                display:       "inline-block",
+                marginTop:     "1.4rem",
+                fontFamily:    T.mono,
+                fontSize:      "0.66rem",
+                letterSpacing: "0.1em",
+                textTransform: "uppercase",
+                color:         T.accent,
+                textDecoration: "none",
+                borderBottom:  `1px solid ${T.accent}`,
+                paddingBottom: "0.2rem",
+              }}
+            >
+              Read my reports and samples ↓
+            </a>
           </p>
 
           {/* Stats */}

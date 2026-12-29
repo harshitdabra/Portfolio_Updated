@@ -2,7 +2,7 @@ import { useState } from "react";
 import Reveal from "./Reveal";
 import SectionHeader from "./SectionHeader";
 import { T } from "../styles/tokens";
-import { reports, coverage, dashboards, published, duneProfile } from "../data/research";
+import { reports, samples, coverage, dashboards, published, duneProfile } from "../data/research";
 
 const mono = {
   fontFamily:    T.mono,
@@ -28,21 +28,22 @@ const title = {
 };
 const line = `1px solid ${T.border}`;
 
-function SubHead({ children, href, linkLabel }) {
+function SubHead({ children, href, linkLabel, first }) {
   return (
-    <div style={{ display: "flex", justifyContent: "space-between", gap: "1rem", margin: "4.5rem 0 1.4rem" }}>
+    <div style={{ display: "flex", justifyContent: "space-between", gap: "1rem", margin: first ? "0 0 1.4rem" : "4.5rem 0 1.4rem" }}>
       <h3 style={{ ...mono, fontWeight: 400, color: T.accent }}>{children}</h3>
       {href && <TextLink href={href}>{linkLabel}</TextLink>}
     </div>
   );
 }
 
-function TextLink({ href, children }) {
+function TextLink({ href, children, download }) {
   const [hov, setHov] = useState(false);
-  const external = !href.startsWith("mailto:");
+  const external = !href.startsWith("mailto:") && !download;
   return (
     <a
       href={href}
+      download={download || undefined}
       target={external ? "_blank" : undefined}
       rel={external ? "noreferrer" : undefined}
       onMouseEnter={() => setHov(true)}
@@ -75,8 +76,44 @@ function Report({ report }) {
           ))}
         </div>
       )}
-      <TextLink href={href}>{report.href ? "Read report" : "Request copy"}</TextLink>
+      <div style={{ display: "flex", gap: "2rem", flexWrap: "wrap" }}>
+        <TextLink href={href}>{report.href ? "Read report" : "Request copy"}</TextLink>
+        {report.href && <TextLink href={report.href} download={fileName(report.href)}>Download PDF</TextLink>}
+      </div>
     </div>
+  );
+}
+
+const fileName = (href) => href.split("/").pop();
+
+function Sample({ item }) {
+  const [hov, setHov] = useState(false);
+  return (
+    <a
+      href={item.href}
+      target="_blank"
+      rel="noreferrer"
+      onMouseEnter={() => setHov(true)}
+      onMouseLeave={() => setHov(false)}
+      style={{
+        display:        "flex",
+        flexDirection:  "column",
+        padding:        "1.9rem",
+        background:     hov ? T.surface : T.bg,
+        textDecoration: "none",
+        transition:     "background 0.25s",
+      }}
+    >
+      <div style={{ display: "flex", justifyContent: "space-between", gap: "1rem", marginBottom: "0.9rem" }}>
+        <span style={{ ...mono, color: T.accent }}>{item.tag}</span>
+        <span style={{ ...mono, whiteSpace: "nowrap" }}>{item.date}</span>
+      </div>
+      <div style={{ ...title, fontSize: "0.78rem", color: hov ? T.accent : T.text, marginBottom: "0.7rem", transition: "color 0.2s" }}>
+        {item.title}
+      </div>
+      <p style={{ ...body, fontSize: "0.84rem", marginBottom: "1.2rem" }}>{item.desc}</p>
+      <span style={{ ...mono, color: hov ? T.accent : T.text, marginTop: "auto", transition: "color 0.2s" }}>Read PDF ↗</span>
+    </a>
   );
 }
 
@@ -128,7 +165,17 @@ export default function Research() {
       <SectionHeader num="02" title="Research" />
 
       <Reveal>
+        <SubHead first>Reports</SubHead>
         {reports.map((r) => <Report key={r.title} report={r} />)}
+      </Reveal>
+
+      <Reveal>
+        <div id="samples" style={{ scrollMarginTop: "6rem" }}>
+          <SubHead>Writing samples</SubHead>
+          <div className="grid-3" style={{ ...cells, gridTemplateColumns: "repeat(3, 1fr)" }}>
+            {samples.map((s) => <Sample key={s.title} item={s} />)}
+          </div>
+        </div>
       </Reveal>
 
       <Reveal>

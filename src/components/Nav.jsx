@@ -3,6 +3,7 @@ import { T } from "../styles/tokens";
 const NAV_LINKS = [
   { label: "Work",     href: "#work"     },
   { label: "Research", href: "#research" },
+  { label: "Samples",  href: "#samples"  },
   { label: "Projects", href: "#projects" },
   { label: "Skills",   href: "#skills"   },
   { label: "Contact",  href: "#contact"  },

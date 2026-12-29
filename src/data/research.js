@@ -9,11 +9,11 @@ export const reports = [
   {
     title: "Bitcoin Miners' Power Promises, Checked Against Their Filings",
     date:  "Dec 2026",
-    desc:  "Ten listed bitcoin miners' hashrate, power and AI targets, compared with what they later reported.",
+    desc:  "This report compares the hashrate, power and AI capacity targets set by ten listed bitcoin miners with the figures they later reported.",
     findings: [
-      { stat: "5 of 7",   text: "Dated hashrate targets that miners met, one of them only after the target was cut." },
-      { stat: "1,151 MW", text: "Capacity Riot has leased to AI tenants, against 25 MW delivered so far." },
-      { stat: "6",        text: "AI and power milestones pushed to later dates during 2026." },
+      { stat: "5 of 7",   text: "Dated hashrate targets that were met, including one that Riot reached after lowering it." },
+      { stat: "1,151 MW", text: "Critical IT capacity Riot has leased to AI tenants, of which 25 MW had been delivered by November 4, 2026." },
+      { stat: "6",        text: "AI and power milestones with stated dates that were moved later during 2026." },
     ],
     href:  "/reports/bitcoin-miner-power-report-dec-2026.pdf",
   },

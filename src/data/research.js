@@ -7,6 +7,17 @@
  */
 export const reports = [
   {
+    title: "Bitcoin Miner Power Report",
+    date:  "Dec 2026",
+    desc:  "What public bitcoin miners promised on hashrate, power and AI leases, checked against what they actually switched on.",
+    findings: [
+      { stat: "5 of 7",   text: "Dated hashrate targets that miners met, one of them only after the target was cut." },
+      { stat: "1,151 MW", text: "Capacity Riot has leased to AI tenants, against 25 MW delivered so far." },
+      { stat: "6",        text: "AI and power milestones pushed to later dates during 2026." },
+    ],
+    href:  "/reports/bitcoin-miner-power-report-dec-2026.pdf",
+  },
+  {
     title: "Post-Quantum Cryptography Report",
     date:  "Dec 2026",
     desc:  "How the NSA's post-quantum warning hit Bitcoin, and which quantum-resistant networks rallied while it fell.",

@@ -7,9 +7,9 @@
  */
 export const reports = [
   {
-    title: "Bitcoin Miner Power Report",
+    title: "Bitcoin Miners' Power Promises, Checked Against Their Filings",
     date:  "Dec 2026",
-    desc:  "What public bitcoin miners promised on hashrate, power and AI leases, checked against what they actually switched on.",
+    desc:  "Ten listed bitcoin miners' hashrate, power and AI targets, compared with what they later reported.",
     findings: [
       { stat: "5 of 7",   text: "Dated hashrate targets that miners met, one of them only after the target was cut." },
       { stat: "1,151 MW", text: "Capacity Riot has leased to AI tenants, against 25 MW delivered so far." },
